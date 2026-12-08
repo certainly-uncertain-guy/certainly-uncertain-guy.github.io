@@ -1,7 +1,7 @@
 ---
 title: "Starting a research project"
 date: 2026-07-16
-categories: [mentoring]
+categories: [learning]
 tags: [research, writing, process]
 excerpt: "A practical guide to running a research project end to end"
 ---
