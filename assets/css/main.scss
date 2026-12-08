@@ -899,3 +899,11 @@ a:hover {
 .post-content table th {
   background-color: var(--background);
 }
+
+/* Major section headings in posts: plain text color with a light rule above.
+   Usage in markdown: put `{: .section-break}` on the line after the `## ` heading. */
+.post-content h2.section-break {
+  border-top: 1px solid var(--border-color);
+  padding-top: 1.5rem;
+  margin-top: 3rem;
+}

@@ -7,7 +7,8 @@ excerpt: "Two years after leaving grad school for BNSF Railway: what I got wrong
 ---
 June 3, 2026 marked two years since I finished grad school and joined BNSF Railway. Since then, I have been reflecting on the lessons I learnt over these two years, and while they still feel fresh, I am making an attempt to put them on paper. The idea is that through essays like this one, I can look back and see how my worldview evolves with time.
 
-## <span style="color: var(--note-color);">From academia to industry</span>
+## From academia to industry
+{: .section-break}
 
 I arrived at BNSF with the enthusiasm of someone who had spent years immersed in graduate coursework and research, and who had built an arsenal of analytical tools he felt ready to put to use. During grad school, I took eighteen courses, an unusually high number, spanning several areas of Applied Mathematics: machine learning and reinforcement learning, distributionally robust optimization, simulation and queuing theory, and discrete optimization. Grad school days were, in many ways, the best of my life: alongside a deep dive into developing modeling and algorithmic frameworks for network resilience decision making against extreme events, I explored an enormous breadth of adjacent fields. When I finally started my job, I was eager to put all of it to use.
 
@@ -49,7 +50,8 @@ While I picked up on some of the things that mattered more in industry than in a
 
 I will get to specifics shortly, but the short version is this: because I did not account for all these factors, it took ten months after the model was ready for it to catch the attention of a vice president, fourteen months for it to finally make it into production, and fifteen months before finance signed off, confirming that the model was making a measurable financial impact.
 
-## <span style="color: var(--note-color);">From mid level to senior engineer</span>
+## From mid level to senior engineer
+{: .section-break}
 
 Interestingly, right around the end of my first year, a senior colleague of mine left BNSF, and I was made the new owner of a project related to flat yard switching. In essence, this is a ginormous combinatorial optimization problem that cannot simply be thrown at a solver. Because the project involved resources from other teams, I had to put my own project on the shelf for a while and devote myself entirely to picking this one up.
 
@@ -127,6 +129,7 @@ The setup: when the model's solution cannot be executed, the human completes the
 
 This is what separates a model that gets better over time from one that just accumulates complaints.
 
-## <span style="color: var(--note-color);">Two years, summarized</span>
+## Two years, summarized
+{: .section-break}
 
 The common thread across all of this: optimize for leverage. Not for lines of code, not for model complexity, not for how technically interesting the problem is, but for leverage: the decisions and systems that multiply the output of everyone around you. That is what two years in has taught me to care about.
