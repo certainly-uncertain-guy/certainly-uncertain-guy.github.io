@@ -4,7 +4,6 @@ date: 2026-12-08
 categories: [mentoring]
 tags: [engineering, process, communication]
 excerpt: "The industry counterpart to my research project guide: what I got wrong on my first large projects, and the process I am now following to choose, build, ship and follow up on work that has to hold up in the field."
-published: false   # draft: flip to true (or delete this line) to publish
 ---
 In an [earlier post]({% post_url mentoring/2026-07-16-starting-a-research-project %}) I described the process I converged to for running a research project during my PhD. That process took years of trial and error to settle. The industry version is still settling, and this post is my attempt to write down where it stands today.
 
